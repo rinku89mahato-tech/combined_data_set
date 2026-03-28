@@ -1,0 +1,25 @@
+TeamName,RunsScored,RunsAllowed,Wins,Losses,ERA,Expectations
+Washington Nationals,10,4,1,0,36,High
+St. Louis Cardinals,9,7,1,0,63,High
+Baltimore Orioles,2,1,1,0,9,Low
+Boston Red Sox,3,0,1,0,0,Low
+Philadelphia Phillies,5,3,1,0,27,Average
+New York Yankees,7,0,1,0,0,High
+New York Mets,11,7,1,0,63,High
+Cleveland Guardians,6,4,1,0,36,High
+Milwaukee Brewers,14,2,1,0,18,High
+Detroit Tigers,8,2,1,0,18,High
+Los Angeles Dodgers,8,2,1,0,18,High
+Los Angeles Angels,3,0,1,0,0,Low
+Pittsburgh Pirates,7,11,0,1,99,High
+Arizona Diamondbacks,2,8,0,1,72,Low
+Texas Rangers,3,5,0,1,45,Low
+San Francisco Giants,0,7,0,1,63,Low
+Seattle Mariners,4,6,0,1,54,Average
+San Diego Padres,2,8,0,1,72,Low
+Chicago Cubs,4,10,0,1,90,Average
+Cincinnati Reds,0,3,0,1,27,Low
+Houston Astros,0,3,0,1,27,Low
+Chicago White Sox,2,14,0,1,126,Low
+Minnesota Twins,1,2,0,1,18,Low
+Tampa Bay Rays,7,9,0,1,81,High
